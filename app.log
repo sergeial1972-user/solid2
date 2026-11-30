@@ -1,0 +1,107 @@
+11-28 04:20 logging_handler config_handler.py ERROR    config.toml not found creating base config file
+11-28 04:20 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 04:24 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:07 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:07 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:21 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:23 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:24 logging_handler config_handler.py ERROR    config.toml not found creating base config file
+11-28 05:24 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:24 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:24 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:25 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:26 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:26 openai._base_client _base_client.py INFO     Retrying request in 0.395000 seconds (retry 1 of 2)
+11-28 05:26 openai._base_client _base_client.py INFO     Retrying request in 0.752129 seconds (retry 2 of 2)
+11-28 05:27 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:27 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 400 Bad Request"
+11-28 05:37 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:37 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:39 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:39 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:41 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:41 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:41 logging_handler agent_loop.py INFO     Agent steps: 0
+11-28 05:41 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:41 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:41 logging_handler agent_loop.py INFO     Agent steps: 0
+11-28 05:43 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:43 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:43 logging_handler agent_loop.py INFO     Agent steps: 0
+11-28 05:45 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 05:46 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:46 logging_handler agent_loop.py INFO     Agent steps: 0
+11-28 05:46 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:46 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 05:46 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 05:46 logging_handler agent_loop.py INFO     Agent steps: 2
+11-28 07:09 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:09 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 07:10 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:10 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 07:10 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 07:11 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:12 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 07:12 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 07:12 logging_handler agent_loop.py INFO     Loop ended by end token: [END]
+11-28 07:39 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:40 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:43 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:43 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 07:44 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:48 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:50 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:51 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:52 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:54 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 08:57 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:08 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:09 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:10 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:13 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:13 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 09:34 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 10:18 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 10:19 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 10:19 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 10:20 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 10:20 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:34 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:43 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:44 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 11:44 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 11:44 logging_handler agent_loop.py INFO     Loop ended by end token: [END]
+11-28 11:48 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:48 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:51 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:52 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 11:52 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 11:52 logging_handler agent_loop.py INFO     Loop ended by end token: [END]
+11-28 11:52 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:53 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 11:53 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 11:53 logging_handler agent_loop.py INFO     Loop ended by end token: [END]
+11-28 11:53 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:53 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 11:53 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 11:58 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 11:58 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 11:58 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 12:01 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 12:01 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:01 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 12:02 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 12:02 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:02 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 12:02 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 400 Bad Request"
+11-28 12:03 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 12:03 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:03 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 12:03 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:03 logging_handler agent_loop.py INFO     Agent steps: 2
+11-28 12:03 logging_handler agent_loop.py INFO     Loop ended by end token: [END]
+11-28 12:07 logging_handler config_handler.py INFO     Config loaded: found 3 objects
+11-28 12:07 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:07 logging_handler agent_loop.py INFO     Agent steps: 1
+11-28 12:07 httpx2       _client.py INFO     HTTP Request: POST http://192.168.1.113:9931/v1/chat/completions "HTTP/1.1 200 OK"
+11-28 12:07 logging_handler agent_loop.py INFO     Agent steps: 2

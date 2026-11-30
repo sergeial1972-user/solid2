@@ -1,0 +1,4 @@
+.venv/
+*.json
+*.toml
+__pycache__/
