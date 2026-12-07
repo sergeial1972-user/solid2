@@ -2,3 +2,5 @@
 *.json
 *.toml
 __pycache__/
+*.log
+*.db
