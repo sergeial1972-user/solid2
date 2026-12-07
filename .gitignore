@@ -1,5 +1,5 @@
 .venv/
-*.json
+.json
 *.toml
 __pycache__/
 *.log
